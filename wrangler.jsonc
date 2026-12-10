@@ -118,7 +118,9 @@
   // ===========================================================================
   //
   // ▶ 方案 A：KV（默认启用，免费额度大、最通用）
-  //  "kv_namespaces": [{ "binding": "KV" }],
+  // 不填写 id：Wrangler 4.118 支持部署时自动创建 KV Namespace。
+  // GitHub 集成部署会在 Cloudflare 侧创建资源并注入 binding，Namespace ID 可在控制台查看。
+  "kv_namespaces": [{ "binding": "KV" }],
   //
   // ▶ 方案 B：D1（关系型，可与 Go 后端共享库）
   // "d1_databases": [
